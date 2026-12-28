@@ -1,6 +1,6 @@
 ## Hi there 👋
 ## My personal projects
-- [HighNoonGameStudio](https://github.com/HighNoonGameStudio/skibidinf_game)
+- [HighNoonGameStudio](https://github.com/HighNoonGameStudio)
 - [Numismático](https://github.com/JotaPe-40/numismatico)
 - [Visual_SoundBoard](https://github.com/JotaPe-40/visual_soundboard)
 - [ApocalipseLivro](https://github.com/JotaPe-40/apocalipseLivro)
